@@ -3,7 +3,7 @@
 # Final Project: Penalty Kick Simulation
 # December 11, 2026
 
-# Description: This file tests the following functions for penalty_kick.py for common and edge conditions as desribed in comments:
+# Description: This file tests the following functions for penalty_kick.py for common and edge conditions as described in comments:
 # -get_air_resistance
 # -initial_velocities
 # -time_step_z
